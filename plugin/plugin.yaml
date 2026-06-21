@@ -1,0 +1,7 @@
+name: eephory
+version: 1.0.0
+description: "Relevance-gated memory injection — searches GBrain on session start and injects relevant pages into the first user message."
+author: Ryan Underdown
+kind: standalone
+provides_hooks:
+  - pre_llm_call
