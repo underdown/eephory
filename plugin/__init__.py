@@ -1,6 +1,6 @@
 """Eephory — relevance-gated memory injection from GBrain.
 
-Searches GBrain on the first turn of each session and injects
+Searches GBrain on every turn (subject to cooldown) and injects
 relevant page summaries into the user's message. Logs injections
 for feedback-loop analysis.
 """
